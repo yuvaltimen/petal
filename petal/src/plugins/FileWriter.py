@@ -2,8 +2,10 @@ from collections.abc import Iterable
 
 from petal.src.logger import logger
 from petal.src.core.operators.Writer import Writer
+from petal.src.registry import register_operator
 
 
+@register_operator("FileWriter")
 class FileWriter(Writer):
 
     def __init__(self, operator_id, file_path: str):

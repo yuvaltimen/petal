@@ -1,0 +1,18 @@
+edges:
+  - - reader
+    - filter
+  - - filter
+    - writer
+nodes:
+  filter:
+    params:
+      pattern: '[a|e|i|o|u]'
+    type: RegexFilter
+  reader:
+    params:
+      file_path: /Users/yuvaltimen/Coding/petal/petal/data/example_input_serialized.txt
+    type: FileReader
+  writer:
+    params:
+      file_path: /Users/yuvaltimen/Coding/petal/petal/data/example_output_serialized.txt
+    type: FileWriter

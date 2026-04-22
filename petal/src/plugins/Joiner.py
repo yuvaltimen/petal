@@ -3,8 +3,10 @@ from typing import Any, Iterable, Callable
 from functools import reduce
 
 from petal.src.core.operators.NonTerminalOperator import NonTerminalOperator
+from petal.src.registry import register_operator
 
 
+@register_operator("Joiner")
 class Joiner(NonTerminalOperator):
     def __init__(self, operator_id: str, reducer_func: Callable):
         super().__init__(operator_id)

@@ -8,7 +8,10 @@ from botocore.exceptions import ClientError, BotoCoreError
 from petal.src.logger import logger
 from petal.src.core.operators.Writer import Writer
 
+from petal.src.registry import register_operator
 
+
+@register_operator("SqsWriter")
 class SqsWriter(Writer):
     def __init__(self, operator_id: str, queue_name: str, aws_region: str):
         super().__init__(operator_id)

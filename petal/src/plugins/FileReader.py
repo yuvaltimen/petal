@@ -2,8 +2,10 @@ from typing import Iterable
 
 from petal.src.logger import logger
 from petal.src.core.operators.Reader import Reader
+from petal.src.registry import register_operator
 
 
+@register_operator("FileReader")
 class FileReader(Reader):
 
     def __init__(self, operator_id: str, file_path: str):
